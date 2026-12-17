@@ -6,6 +6,13 @@ Eight tool-using agents plus an orchestrator and a replan sub-orchestrator share
 
 The app serves **two audiences** from one graph: a customer-facing self-service explorer, and the RM workbench.
 
+## Project Overview and Technical Report
+
+- **[Project Poster (PDF)](Agentic_Home_Loan_Workbench_Poster.pdf)** gives a one-page overview of the loan workflow, multi-agent architecture and key results.
+- **[Design and Evaluation Report](docs/design-and-evaluation.md)** explains how the system handles loan calculations and human review, with failure cases, engineering fixes and evaluation results.
+
+## Interface Preview
+
 ![The landing page — one agentic system, two workspaces](images/workbench_frontpage_blurred.png)
 
 ## Setup
